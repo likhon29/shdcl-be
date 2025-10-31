@@ -1,0 +1,14 @@
+module.exports.authService = require("./auth.service");
+module.exports.projectService = require("./project.service");
+module.exports.galleryService = require("./gallery.service");
+module.exports.jobService = require("./job.services");
+module.exports.employeeService = require("./employee.service");
+module.exports.branchService = require("./branch.service");
+module.exports.tokenService = require("./token.service");
+module.exports.applicantService = require("./applicant.service");
+module.exports.mailService = require("./mail.service");
+module.exports.queryService = require("./query.service");
+module.exports.incomeService = require("./income.service");
+module.exports.expenseService = require("./expense.service");
+module.exports.dashboardService = require("./dashboard.service");
+module.exports.userService = require("./user.service");

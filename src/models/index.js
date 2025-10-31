@@ -1,0 +1,10 @@
+module.exports.User = require("./user.model");
+module.exports.Project = require("./project.model");
+module.exports.Gallery = require("./gallery.model");
+module.exports.Job = require("./job.model");
+module.exports.Employee = require("./employee.model");
+module.exports.Branch = require("./branch.model");
+module.exports.Applicant = require("./applicant.model");
+module.exports.Query = require("./query.model");
+module.exports.Expense = require("./expense.model");
+module.exports.Income = require("./income.model");

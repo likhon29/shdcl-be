@@ -1,0 +1,24 @@
+# node modules
+node_modules
+
+# package lock
+package-lock.json
+
+# yarn lock
+yarn.lock
+
+# bun lock
+bun.lockb
+
+# env file
+.env
+
+# logs
+logs
+*.log
+
+# temp files
+temp
+*.temp
+
+# other files

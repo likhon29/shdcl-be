@@ -1,0 +1,13 @@
+module.exports.authController = require("./auth.controller");
+module.exports.projectController = require("./project.controller");
+module.exports.galleryController = require("./gallery.controller");
+module.exports.jobController = require("./job.controller");
+module.exports.employeeController = require("./employee.controller");
+module.exports.branchController = require("./branch.controller");
+module.exports.applicantController = require("./applicant.controller");
+module.exports.mailController = require("./mail.controller");
+module.exports.queryController = require("./query.controller");
+module.exports.incomeController = require("./income.controller");
+module.exports.expenseController = require("./expense.controller");
+module.exports.dashboardController = require("./dashboard.controller");
+module.exports.userController = require("./user.controller");
