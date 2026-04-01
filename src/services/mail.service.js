@@ -23,9 +23,7 @@ exports.sendMailWithGmail = async (data) => {
       user: process.env.SENDER_MAIL,
       clientId: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
-      refreshToken:
-        "process.env.REFRESH_TOKEN",
-      // refreshToken: process.env.REFRESH_TOKEN,
+      refreshToken: process.env.REFRESH_TOKEN,
       accessToken: accessToken,
     },
   });
@@ -65,9 +63,7 @@ exports.sendOTP = async (email, OTP) => {
       user: process.env.SENDER_MAIL,
       clientId: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
-      refreshToken:
-        "process.env.REFRESH_TOKEN",
-      // refreshToken: process.env.REFRESH_TOKEN,
+      refreshToken: process.env.REFRESH_TOKEN,
       accessToken: accessToken,
     },
   });
@@ -135,9 +131,7 @@ exports.sendPassword = async (email, password) => {
       user: process.env.SENDER_MAIL,
       clientId: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
-      refreshToken:
-        "process.env.REFRESH_TOKEN",
-      // refreshToken: process.env.REFRESH_TOKEN,
+      refreshToken: process.env.REFRESH_TOKEN,
       accessToken: accessToken,
     },
   });

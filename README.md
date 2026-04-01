@@ -61,3 +61,39 @@ Explain how others can contribute to your project if it's open-source.
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Deploy To Vercel
+
+This project is configured to run on Vercel Serverless Functions.
+
+### 1. Push your project to GitHub
+
+Make sure your latest code (including `api/index.js` and `vercel.json`) is pushed.
+
+### 2. Import project in Vercel
+
+1. Open Vercel dashboard.
+2. Click **Add New Project**.
+3. Import this repository.
+4. Keep framework preset as **Other**.
+
+### 3. Add environment variables in Vercel
+
+Set all values from your local `.env` in Vercel Project Settings > Environment Variables.
+
+Required variables include:
+
+- `MONGODB_URL`
+- `JWT_SECRET`
+- `JWT_ACCESS_EXPIRATION_MINUTES`
+- `OTP_EXPIRATION_HOURS`
+
+Also add any other keys used by your app (AWS, mail, etc.).
+
+### 4. Deploy
+
+Click **Deploy** in Vercel.
+
+After deployment, your existing API path format remains the same:
+
+- `/api/v1/...`
